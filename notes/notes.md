@@ -24,3 +24,18 @@
 - `/cost` → shows subscription info
 
 ## Notes
+
+## CLAUDE.md - March 17, 2026
+
+### What is CLAUDE.md?
+A special file that tells future Claude Code sessions everything about the project so it doesn't have to relearn it every time. It's like leaving yourself a note for the next session.
+
+### What We Added to CLAUDE.md
+- Project overview (what this repo is and what it's for)
+- Tic Tac Toe game architecture — how the code works (single file, game state variables, win detection)
+- How to run the game (just open in browser, no server needed)
+- Repository structure
+- GitHub repo link
+
+### Why It Matters
+Every time you start a new Claude Code session, it reads CLAUDE.md first. This saves tokens and time because Claude already knows the project context without having to explore the files from scratch.
